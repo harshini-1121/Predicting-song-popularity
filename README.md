@@ -138,17 +138,29 @@ DBSCAN
 📁 Project Structure
 ├── data/
 │   └── songs.csv
+
 ├── notebooks/
+
 │   ├── preprocessing.ipynb
+
 │   ├── clustering.ipynb
+
 │   ├── regression_models.ipynb
+
 │   ├── classification_models.ipynb
+
 │   └── time_series_forecasting.ipynb
+
 │   ├── preprocess.py
+
 │   ├── train_model.py
+
 │   ├── evaluate.py
+
 │   └── utils.py
+
 ├── README.md
+
 └── requirements.txt
 
 🧪 How to Run the Project
