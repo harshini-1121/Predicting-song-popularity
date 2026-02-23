@@ -1,6 +1,6 @@
 🎵 Song Popularity Prediction
 
-A Machine Learning Project to Predict & Analyze Music Success
+A Machine Learning Project to Predict & Analyze Music Sucess 
 
 📌 Project Overview
 
